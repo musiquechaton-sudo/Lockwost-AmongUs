@@ -1,0 +1,39 @@
+.bloc1, .bloc2, .bloc3 {
+  margin: 10px 20px 10px 20px;
+  border: 4px solid #FFFFFF;
+  padding: 20px 10px 20px 10px;
+  vertical-align: top;
+}
+
+.bloc1 {
+background: rgb(0 0 0 / 60%);
+  border: 4px solid white;
+  padding: 20px 10px 20px 10px;
+  width: 400px;
+  height: 140px;
+margin: 10px 20px 10px 20px;
+border-radius : 10px; 
+display : inline-block;
+}
+
+.bloc2 {
+background: rgb(0 0 0 / 80%);
+  border: 4px solid white;
+  padding: 20px 10px 20px 10px;
+  width : 500 ;
+  height: 140px;
+margin: 10px 20px 10px 20px;
+border-radius : 10px ;
+display : inline-block;
+}
+
+.bloc3 {
+background: rgb(15 0 15 / 80%);
+  border: 4px solid white;
+  padding: 20px 10px 20px 10px;
+  width: 972px;
+  height: 900px;
+margin: 30px 20px 10px 20px;
+border-radius : 20px ;
+display : inline-block;
+}
